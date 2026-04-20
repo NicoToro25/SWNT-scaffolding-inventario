@@ -55,11 +55,214 @@ Salida requerida:
 
 b. Árbol de directorios
 
-
+├───dist
+│   └───assets
+├───node_modules
+│   ├───.bin
+│   ├───.vite
+│   │   └───deps
+│   ├───.vite-temp
+│   ├───@emnapi
+│   ├───@napi-rs
+│   ├───@oxc-project
+│   │   └───types
+│   ├───@rolldown
+│   │   ├───binding-win32-x64-msvc
+│   │   └───pluginutils
+│   │       └───dist
+│   │           └───filter
+│   ├───@supabase
+│   │   ├───auth-js
+│   │   │   ├───dist
+│   │   │   │   ├───main
+│   │   │   │   │   └───lib
+│   │   │   │   │       └───web3
+│   │   │   │   └───module
+│   │   │   │       └───lib
+│   │   │   │           └───web3
+│   │   │   └───src
+│   │   │       └───lib
+│   │   │           └───web3
+│   │   ├───functions-js
+│   │   │   ├───dist
+│   │   │   │   ├───main
+│   │   │   │   └───module
+│   │   │   └───src
+│   │   ├───phoenix
+│   │   │   ├───assets
+│   │   │   │   └───js
+│   │   │   │       └───phoenix
+│   │   │   └───priv
+│   │   │       └───static
+│   │   │           └───types
+│   │   ├───postgrest-js
+│   │   │   ├───dist
+│   │   │   └───src
+│   │   │       ├───select-query-parser
+│   │   │       └───types
+│   │   │           └───common
+│   │   ├───realtime-js
+│   │   │   ├───dist
+│   │   │   │   ├───main
+│   │   │   │   │   ├───lib
+│   │   │   │   │   └───phoenix
+│   │   │   │   └───module
+│   │   │   │       ├───lib
+│   │   │   │       └───phoenix
+│   │   │   └───src
+│   │   │       ├───lib
+│   │   │       └───phoenix
+│   │   ├───storage-js
+│   │   │   ├───dist
+│   │   │   │   └───umd
+│   │   │   └───src
+│   │   │       ├───lib
+│   │   │       │   └───common
+│   │   │       └───packages
+│   │   └───supabase-js
+│   │       ├───dist
+│   │       │   └───umd
+│   │       └───src
+│   │           └───lib
+│   │               └───rest
+│   │                   └───types
+│   │                       └───common
+│   ├───@tybys
+│   ├───@types
+│   │   ├───node
+│   │   │   ├───assert
+│   │   │   ├───compatibility
+│   │   │   ├───dns
+│   │   │   ├───fs
+│   │   │   ├───inspector
+│   │   │   ├───path
+│   │   │   ├───readline
+│   │   │   ├───stream
+│   │   │   ├───test
+│   │   │   ├───timers
+│   │   │   ├───ts5.6
+│   │   │   │   └───compatibility
+│   │   │   ├───ts5.7
+│   │   │   │   └───compatibility
+│   │   │   ├───util
+│   │   │   └───web-globals
+│   │   ├───react
+│   │   │   └───ts5.0
+│   │   ├───react-dom
+│   │   │   └───test-utils
+│   │   └───ws
+│   ├───@vitejs
+│   │   └───plugin-react
+│   │       ├───dist
+│   │       ├───node_modules
+│   │       │   └───@rolldown
+│   │       │       └───pluginutils
+│   │       │           └───dist
+│   │       │               └───filter
+│   │       └───types
+│   ├───csstype
+│   ├───detect-libc
+│   │   └───lib
+│   ├───fdir
+│   │   └───dist
+│   ├───iceberg-js
+│   │   └───dist
+│   ├───lightningcss
+│   │   └───node
+│   ├───lightningcss-win32-x64-msvc
+│   ├───nanoid
+│   │   ├───async
+│   │   ├───bin
+│   │   ├───non-secure
+│   │   └───url-alphabet
+│   ├───picocolors
+│   ├───picomatch
+│   │   └───lib
+│   ├───postcss
+│   │   └───lib
+│   ├───react
+│   │   └───cjs
+│   ├───react-dom
+│   │   └───cjs
+│   ├───rolldown
+│   │   ├───bin
+│   │   └───dist
+│   │       └───shared
+│   ├───scheduler
+│   │   └───cjs
+│   ├───source-map-js
+│   │   └───lib
+│   ├───tinyglobby
+│   │   └───dist
+│   ├───tslib
+│   │   └───modules
+│   ├───typescript
+│   │   ├───bin
+│   │   └───lib
+│   │       ├───cs
+│   │       ├───de
+│   │       ├───es
+│   │       ├───fr
+│   │       ├───it
+│   │       ├───ja
+│   │       ├───ko
+│   │       ├───pl
+│   │       ├───pt-br
+│   │       ├───ru
+│   │       ├───tr
+│   │       ├───zh-cn
+│   │       └───zh-tw
+│   ├───undici-types
+│   ├───vite
+│   │   ├───bin
+│   │   ├───dist
+│   │   │   ├───client
+│   │   │   └───node
+│   │   │       └───chunks
+│   │   ├───misc
+│   │   └───types
+│   │       └───internal
+│   └───ws
+│       └───lib
+├───public
+└───src
+    ├───app
+    │   ├───providers
+    │   └───router
+    ├───components
+    │   ├───layout
+    │   └───ui
+    ├───context
+    ├───features
+    │   ├───inventory
+    │   │   ├───components
+    │   │   ├───hooks
+    │   │   ├───services
+    │   │   └───types
+    │   └───suppliers
+    │       ├───components
+    │       ├───hooks
+    │       ├───services
+    │       └───types
+    ├───hooks
+    ├───pages
+    ├───services
+    ├───styles
+    ├───supabase
+    ├───test
+    │   ├───fixtures
+    │   ├───mocks
+    │   └───utils
+    ├───types
+    └───utils
 
 c. Archivo ARUITECTURE.md
 
 Se encuentra en el repositorio en la raíz.
+
+---
+
+## Bitácora de Prompts
 
 ## Preparación del Entorno
 
@@ -585,3 +788,224 @@ Requisitos:
 Formato:
 - Código listo para copiar
 - Separado por archivos
+
+### Respuesta
+
+Voy a generar documentacion base en cada carpeta principal para que el equipo junior tenga reglas claras de que va y que no va en cada capa, y luego te comparto tambien el contenido listo para copiar por archivo.
+
+Read [](file:///c%3A/Users/nikot/OneDrive/Universidad/9.%20Noveno%20semestre/SWNT/ADA-School/Scaffolding-Inventario/src/components)
+
+Read [](file:///c%3A/Users/nikot/OneDrive/Universidad/9.%20Noveno%20semestre/SWNT/ADA-School/Scaffolding-Inventario/src/hooks)
+
+Read [](file:///c%3A/Users/nikot/OneDrive/Universidad/9.%20Noveno%20semestre/SWNT/ADA-School/Scaffolding-Inventario/src/services)
+
+Read [](file:///c%3A/Users/nikot/OneDrive/Universidad/9.%20Noveno%20semestre/SWNT/ADA-School/Scaffolding-Inventario/src/supabase)
+
+Read [](file:///c%3A/Users/nikot/OneDrive/Universidad/9.%20Noveno%20semestre/SWNT/ADA-School/Scaffolding-Inventario/src/types)
+
+Read [](file:///c%3A/Users/nikot/OneDrive/Universidad/9.%20Noveno%20semestre/SWNT/ADA-School/Scaffolding-Inventario/src/context)
+
+Ahora voy a crear un README.md en cada carpeta objetivo con reglas de uso, anti-patrones y ejemplos breves para mantener SoC y Clean Architecture.
+
+Created [](file:///c%3A/Users/nikot/OneDrive/Universidad/9.%20Noveno%20semestre/SWNT/ADA-School/Scaffolding-Inventario/src/components/README.md)
+
+Created [](file:///c%3A/Users/nikot/OneDrive/Universidad/9.%20Noveno%20semestre/SWNT/ADA-School/Scaffolding-Inventario/src/hooks/README.md)
+
+Created [](file:///c%3A/Users/nikot/OneDrive/Universidad/9.%20Noveno%20semestre/SWNT/ADA-School/Scaffolding-Inventario/src/services/README.md)
+
+Created [](file:///c%3A/Users/nikot/OneDrive/Universidad/9.%20Noveno%20semestre/SWNT/ADA-School/Scaffolding-Inventario/src/supabase/README.md)
+
+Created [](file:///c%3A/Users/nikot/OneDrive/Universidad/9.%20Noveno%20semestre/SWNT/ADA-School/Scaffolding-Inventario/src/types/README.md)
+
+Created [](file:///c%3A/Users/nikot/OneDrive/Universidad/9.%20Noveno%20semestre/SWNT/ADA-School/Scaffolding-Inventario/src/context/README.md)
+
+Implementado. Ya quedaron creados los archivos base en cada carpeta principal y aqui tienes el contenido separado por archivo para copiar o ajustar.
+
+Archivo: README.md
+~~~markdown
+# Components Layer
+
+## Que va aqui
+- Componentes de UI y presentacion.
+- Layouts y piezas visuales reutilizables.
+- Props tipadas para renderizar datos.
+
+## Que NO va aqui
+- Llamadas a Supabase.
+- Reglas de negocio (ej: calculos de stock, validaciones de dominio).
+- Orquestacion de flujos de datos complejos.
+
+## Regla de arquitectura
+Los componentes solo muestran informacion y disparan eventos. La logica vive en hooks y el acceso a datos vive en services.
+
+## Ejemplo breve
+```tsx
+interface ProductCardProps {
+  name: string
+  quantity: number
+  onSelect: () => void
+}
+
+export function ProductCard({ name, quantity, onSelect }: ProductCardProps) {
+  return (
+    <article>
+      <h3>{name}</h3>
+      <p>Stock: {quantity}</p>
+      <button onClick={onSelect}>Ver detalle</button>
+    </article>
+  )
+}
+```
+~~~
+
+Archivo: README.md
+~~~markdown
+# Hooks Layer
+
+## Que va aqui
+- Logica reutilizable de UI y casos de uso de frontend.
+- Coordinacion de estado, carga, error y eventos.
+- Composicion de servicios para preparar datos para components.
+
+## Que NO va aqui
+- JSX (excepto en casos avanzados muy justificados).
+- Cliente Supabase directo.
+- Codigo de presentacion.
+
+## Regla de arquitectura
+Hooks consumen services y exponen estado/acciones al componente. Son la frontera entre UI y logica de aplicacion.
+
+## Ejemplo breve
+```ts
+import { useEffect, useState } from 'react'
+import { listInventory } from '../services'
+
+export function useInventoryList() {
+  const [items, setItems] = useState([])
+
+  useEffect(() => {
+    listInventory().then(setItems)
+  }, [])
+
+  return { items }
+}
+```
+~~~
+
+Archivo: README.md
+~~~markdown
+# Services Layer
+
+## Que va aqui
+- Acceso a datos y operaciones tecnicas (CRUD, queries, mapeos).
+- Funciones orientadas al dominio: inventory, suppliers, movements.
+- Manejo de errores de infraestructura.
+
+## Que NO va aqui
+- JSX o componentes React.
+- Estado visual de pantalla.
+- Reglas de estilo o rendering.
+
+## Regla de arquitectura
+Services son la unica puerta de entrada a la infraestructura de datos para el resto de la app.
+
+## Ejemplo breve
+```ts
+import { supabase, tables } from '../supabase'
+
+export async function listInventory() {
+  const { data, error } = await supabase.from(tables.inventory).select('*')
+  if (error) throw error
+  return data ?? []
+}
+```
+~~~
+
+Archivo: README.md
+~~~markdown
+# Supabase Integration Layer
+
+## Que va aqui
+- Configuracion del cliente Supabase.
+- Helpers tecnicos de auth o definicion de tablas.
+- Adaptadores de infraestructura especificos de Supabase.
+
+## Que NO va aqui
+- Componentes o hooks de UI.
+- Reglas de negocio del dominio.
+- Uso directo desde components.
+
+## Regla de arquitectura
+Solo services puede importar desde esta carpeta. Components y hooks no deben depender directamente del cliente.
+
+## Ejemplo breve
+```ts
+import { createClient } from '@supabase/supabase-js'
+
+export const supabase = createClient(
+  import.meta.env.VITE_SUPABASE_URL,
+  import.meta.env.VITE_SUPABASE_ANON_KEY,
+)
+```
+~~~
+
+Archivo: README.md
+~~~markdown
+# Types Layer
+
+## Que va aqui
+- Tipos globales del dominio (InventoryItem, Supplier, StockMovement).
+- DTOs y contratos de entrada/salida.
+- Tipos compartidos entre features y capas.
+
+## Que NO va aqui
+- Logica ejecutable.
+- Llamadas de red o acceso a datos.
+- JSX o estado de UI.
+
+## Regla de arquitectura
+Los tipos son contratos estables para reducir errores de integracion entre capas.
+
+## Ejemplo breve
+```ts
+export interface InventoryItem {
+  id: string
+  name: string
+  quantity: number
+  updatedAt: string
+}
+```
+~~~
+
+Archivo: README.md
+~~~markdown
+# Context Layer
+
+## Que va aqui
+- Estado global de aplicacion (sesion, filtros globales, preferencias).
+- Providers y hooks de contexto para compartir estado.
+- Logica de coordinacion global, no de dominio complejo.
+
+## Que NO va aqui
+- Consultas directas a Supabase.
+- Logica de negocio pesada de inventario.
+- Componentes de presentacion.
+
+## Regla de arquitectura
+Context distribuye estado global; la logica de negocio principal sigue en hooks y services.
+
+## Ejemplo breve
+```tsx
+import { createContext, useContext, useState } from 'react'
+
+const AuthContext = createContext<{ userId: string | null }>({ userId: null })
+
+export function useAuthContext() {
+  return useContext(AuthContext)
+}
+```
+~~~
+
+Si quieres, en el siguiente paso tambien te puedo dejar una version equivalente en archivos index.ts, index.ts, index.ts, index.ts, index.ts y index.ts con comentarios de reglas para que queden visibles directamente en el codigo.
+
+Made changes.
