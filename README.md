@@ -6,29 +6,60 @@
 
 Scaffolding de aplicación de gestión de inventario sostenible utilizando React(vite) y Supabase. Se aplica el Desarrollo Basado en Especificaciones (BDD) para crear el scaffolding y garantizar que la implementación cumpla con los requisitos definidos en la fase de diseño. 
 
-## Estructura
+## Entregables
 
-```
-apps/
-  api/     # Node.js + Express (POST /v1/analyze, GET /v1/catalog, GET /health)
-  web/     # Next.js 14 (App Router) + Tailwind
-packages/
-  ui/      # Componentes React reutilizables
-  config/  # Tipos compartidos, catálogo de factores, tsconfig base
-```
+a. Captura de pantalla/Texto del Prompt Maestro
 
-## Requisitos
+Actúa como un Arquitecto de Software IA experto en diseño de frontend escalable.
 
-- Node.js 18.18 o superior
-- npm (workspaces)
+Necesito que diseñes la estructura de carpetas para un proyecto con las siguientes características:
 
-## Instalación
+Stack:
+- React con Vite
+- TypeScript
 
-En la raíz del repositorio:
+Contexto del proyecto:
+Aplicación de gestión de inventario sostenible.
+Equipo junior (propenso a mezclar lógica y UI).
 
-```bash
-npm install
-```
+Requisitos estrictos:
+1. Aplicar separación de preocupaciones (SoC):
+   - UI desacoplada de lógica
+   - Lógica desacoplada de acceso a datos
+
+2. Definir claramente las siguientes capas:
+   - components (solo UI)
+   - hooks (lógica reutilizable)
+   - services (acceso a datos)
+   - supabase (configuración e integración)
+   - types (tipado global)
+   - context (estado global)
+
+3. NO permitir:
+   - Llamadas directas a Supabase desde componentes
+   - Lógica de negocio dentro de JSX
+
+4. Incluir:
+   - Estructura escalable por features (opcionalmente)
+   - Archivos index.ts para exportaciones centralizadas
+
+5. Preparar la arquitectura para:
+   - Crecimiento del proyecto
+   - Testing futuro
+   - Integración limpia con Supabase
+
+Salida requerida:
+1. Árbol de carpetas completo (formato tipo `tree`)
+2. Explicación breve de cada carpeta
+3. Buenas prácticas clave para el equipo junior
+
+b. Árbol de directorios
+
+
+
+c. Archivo ARUITECTURE.md
+
+Se encuentra en el repositorio en la raíz.
 
 ## Preparación del Entorno
 
@@ -300,4 +331,257 @@ npm run preview
 
 El proyecto está **100% listo** para comenzar el desarrollo. ¡Buena suerte! 🚀
 
+## Arquitectura Base - EcoTech Solutions
 
+Para la creación del scaffolding, se especificó la arquitectura a implementar que se encuentra en el documento `ARCHITECTURE.md`. Esta arquitectura se basa en los principios de separación de responsabilidades, modularidad, escalabilidad y mantenibilidad. Se definieron capas claras para la UI, lógica de negocio, servicios y tipos, con una integración estructurada con Supabase. Este enfoque garantiza un código limpio, fácil de mantener y escalable a medida que el proyecto crece.
+
+Para poder crearla se utilizó el siguiente prompt:
+
+### Prompt
+
+Actúa como un Arquitecto de Software experto en Clean Architecture, SDD (Specification-Driven Development) y aplicaciones frontend escalables.
+
+Contexto:
+Estoy desarrollando una aplicación de gestión de inventario sostenible para una startup llamada "EcoTech Solutions".
+Stack:
+- React (Vite)
+- TypeScript
+- Supabase como backend (BaaS)
+
+Problema:
+El equipo junior tiende a mezclar lógica de negocio con UI, generando deuda técnica.
+
+Tarea:
+Redacta un archivo llamado ARCHITECTURE.md (300-500 palabras) que defina:
+
+1. Principios arquitectónicos:
+   - Separación de responsabilidades
+   - Modularidad
+   - Escalabilidad
+   - Mantenibilidad
+
+2. Capas del sistema:
+   - UI (components)
+   - Lógica (hooks)
+   - Servicios (incluyendo integración con Supabase)
+   - Tipos (TypeScript)
+
+3. Cómo se integrará Supabase:
+   - Ubicación de cliente Supabase
+   - Patrón de acceso a datos (services layer)
+   - Evitar acceso directo desde componentes
+
+4. Beneficios del enfoque SDD:
+   - Cómo esta especificación reduce errores
+   - Cómo guía al equipo junior
+
+Formato:
+- Markdown
+- Lenguaje técnico pero claro
+
+### Resputesta:
+
+Como respuesta dió la información que se encuentra en el documento `ARCHITECTURE.md`.
+
+Voy a crear el documento solicitado con una guía arquitectónica clara para el equipo junior y luego confirmaré que quedó guardado en el proyecto.
+
+
+Ahora voy a generar el archivo ARCHITECTURE.md con el contenido entre 300 y 500 palabras, alineado a Clean Architecture y SDD para React + Supabase.
+
+Voy a validar rápidamente el conteo de palabras para asegurar que cumple el rango solicitado antes de entregártelo.
+
+Ran terminal command: (Get-Content "ARCHITECTURE.md" -Raw).Split([char[]]" `n`r`t", [System.StringSplitOptions]::RemoveEmptyEntries).Count
+
+Listo. Ya redacté y guardé el documento solicitado en ARCHITECTURE.md.
+
+Validación:
+1. Formato Markdown: cumplido.
+2. Contenido técnico y claro: cumplido.
+3. Cobertura de los 4 puntos solicitados: cumplido.
+4. Rango de 300-500 palabras: cumplido (425 palabras).
+
+Si quieres, en el siguiente paso puedo generar una versión 2 con estructura de carpetas objetivo (feature-based) y ejemplos de nombres de archivos por capa para que el equipo junior la aplique de forma inmediata.
+
+## Creación del prompt maestro
+
+### Prompt
+
+Actúa como un Arquitecto de Software IA experto en diseño de frontend escalable.
+
+Necesito que diseñes la estructura de carpetas para un proyecto con las siguientes características:
+
+Stack:
+- React con Vite
+- TypeScript
+
+Contexto del proyecto:
+Aplicación de gestión de inventario sostenible.
+Equipo junior (propenso a mezclar lógica y UI).
+
+Requisitos estrictos:
+1. Aplicar separación de preocupaciones (SoC):
+   - UI desacoplada de lógica
+   - Lógica desacoplada de acceso a datos
+
+2. Definir claramente las siguientes capas:
+   - components (solo UI)
+   - hooks (lógica reutilizable)
+   - services (acceso a datos)
+   - supabase (configuración e integración)
+   - types (tipado global)
+   - context (estado global)
+
+3. NO permitir:
+   - Llamadas directas a Supabase desde componentes
+   - Lógica de negocio dentro de JSX
+
+4. Incluir:
+   - Estructura escalable por features (opcionalmente)
+   - Archivos index.ts para exportaciones centralizadas
+
+5. Preparar la arquitectura para:
+   - Crecimiento del proyecto
+   - Testing futuro
+   - Integración limpia con Supabase
+
+Salida requerida:
+1. Árbol de carpetas completo (formato tipo `tree`)
+2. Explicación breve de cada carpeta
+3. Buenas prácticas clave para el equipo junior
+
+### Respuesta
+
+**Estructura Propuesta (Escalable y SoC-First)**
+
+src
+├─ app
+│  ├─ router
+│  │  ├─ AppRouter.tsx
+│  │  └─ index.ts
+│  ├─ providers
+│  │  ├─ QueryProvider.tsx
+│  │  ├─ AuthProvider.tsx
+│  │  └─ index.ts
+│  └─ index.ts
+├─ components
+│  ├─ ui
+│  │  ├─ Button.tsx
+│  │  ├─ Card.tsx
+│  │  └─ index.ts
+│  ├─ layout
+│  │  ├─ AppShell.tsx
+│  │  └─ index.ts
+│  └─ index.ts
+├─ hooks
+│  ├─ useDebounce.ts
+│  ├─ usePagination.ts
+│  └─ index.ts
+├─ context
+│  ├─ AuthContext.tsx
+│  ├─ InventoryFilterContext.tsx
+│  └─ index.ts
+├─ supabase
+│  ├─ client.ts
+│  ├─ auth.ts
+│  ├─ tables.ts
+│  └─ index.ts
+├─ services
+│  ├─ inventoryService.ts
+│  ├─ supplierService.ts
+│  ├─ movementService.ts
+│  └─ index.ts
+├─ types
+│  ├─ inventory.types.ts
+│  ├─ supplier.types.ts
+│  ├─ movement.types.ts
+│  └─ index.ts
+├─ features
+│  ├─ inventory
+│  │  ├─ components
+│  │  │  ├─ InventoryTable.tsx
+│  │  │  └─ index.ts
+│  │  ├─ hooks
+│  │  │  ├─ useInventory.ts
+│  │  │  └─ index.ts
+│  │  ├─ services
+│  │  │  ├─ inventoryFeatureService.ts
+│  │  │  └─ index.ts
+│  │  ├─ types
+│  │  │  ├─ inventoryFeature.types.ts
+│  │  │  └─ index.ts
+│  │  └─ index.ts
+│  └─ suppliers
+│     ├─ components
+│     ├─ hooks
+│     ├─ services
+│     ├─ types
+│     └─ index.ts
+├─ test
+│  ├─ mocks
+│  ├─ fixtures
+│  └─ utils
+├─ main.tsx
+└─ index.ts
+
+**Explicación Breve por Carpeta**
+
+- app: composición global (router, providers, bootstrapping).
+- components: solo UI reutilizable, sin reglas de negocio.
+- hooks: lógica reutilizable y orquestación de estado local/feature.
+- context: estado global transversal (auth, filtros globales, sesión).
+- supabase: única capa de configuración e integración del SDK.
+- services: acceso a datos y casos de uso técnicos; encapsula Supabase.
+- types: contratos globales de dominio y DTOs tipados.
+- features: organización por dominio funcional para crecer sin caos.
+- test: base para testing futuro (mocks, datos de prueba, helpers).
+
+**Reglas de Arquitectura (Obligatorias)**
+
+- Components solo consumen hooks/context, nunca clientes de datos.
+- Hooks pueden usar services, pero no importan directamente supabase/client.
+- Services son la única capa que puede llamar a supabase.
+- JSX no contiene lógica de negocio; solo presentación y eventos.
+- Toda carpeta expone API pública mediante index.ts.
+- Dependencias permitidas: components -> hooks/context -> services -> supabase.
+
+**Buenas Prácticas Clave para Equipo Junior**
+
+- Mantener componentes pequeños y “tontos” (presentacionales).
+- Mover validaciones y reglas a hooks o services, no al render.
+- Crear un servicio por agregado de dominio (inventario, proveedores, movimientos).
+- Tipar entradas/salidas de cada servicio para evitar errores tempranos.
+- Evitar imports profundos; usar exportaciones centralizadas con index.ts.
+- Escribir tests de hooks y services primero; UI después.
+- Revisar PR con checklist SoC: si un componente toca Supabase, se rechaza.
+
+## Implementación de archivos base
+
+### Prompt
+
+Actúa como un Arquitecto de Software.
+
+Dada una estructura de carpetas de un proyecto React + TypeScript, genera el contenido base de archivos `index.ts` o `README.md` para cada carpeta principal:
+
+Carpetas:
+- components
+- hooks
+- services
+- supabase
+- types
+- context
+
+Requisitos:
+1. Cada archivo debe explicar claramente:
+   - Qué tipo de código va ahí
+   - Qué NO debe ir ahí
+   - Ejemplo breve si aplica
+
+2. Lenguaje claro para desarrolladores junior
+
+3. Mantener consistencia con principios:
+   - Separación de responsabilidades
+   - Clean Architecture
+
+Formato:
+- Código listo para copiar
+- Separado por archivos

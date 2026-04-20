@@ -1,10 +1,7 @@
+import { AppRouter } from './app/router/index'
+
 function App() {
-  return (
-    <div>
-      <h1>Bienvenido a tu Aplicación</h1>
-      <p>Comienza editando los archivos en src/</p>
-    </div>
-  );
+  return <AppRouter />
 }
 
 export default App;

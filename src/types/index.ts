@@ -1,7 +1,4 @@
-// Define tus tipos y interfaces TypeScript aquí
-// Ejemplo:
-// export interface User {
-//   id: number;
-//   name: string;
-//   email: string;
-// }
+export * from './inventory.types'
+export * from './supplier.types'
+export * from './movement.types'
+
